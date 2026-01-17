@@ -1,0 +1,26 @@
+# ===== Node / Web =====
+node_modules/
+dist/
+server/public/
+vite.config.ts.*
+*.tar.gz
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Secrets =====
+.env
+
+# ===== Database (SQLite local) =====
+balances.db
+
+# ===== Replit =====
+.replit
+replit.md
